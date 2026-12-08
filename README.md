@@ -10,6 +10,10 @@ Wiki em português aplicada à ciência e engenharia da computação, com 76 aul
 
 Não é preciso saber programar ou preparar um repositório para iniciar. Leia [Comece aqui](https://aloisiocosta-professor.github.io/python-em-uma-linha/comece-aqui.html), siga as aulas na ordem e use o papel para prever as respostas. Pré-requisitos, vocabulário e habilidade de raciocínio aparecem em cada aula. As bibliotecas adicionais são necessárias apenas mais adiante, na trilha científica.
 
+## Primeiro teste sem instalar dependências
+
+Abra o terminal na raiz e rode `python examples/01.py`. A saída esperada é **Olá, computação!**. Isso só confirma que o primeiro exemplo roda. O [workflow de verificação](.github/workflows/verify.yml) usa Python 3.14 e Node 22 para validar o conjunto; o verificador grava `research/test-results.json`. A validação estática e de execução dos exemplos não substitui o teste no navegador.
+
 ## Reproduzir e manter a wiki
 
 Requisitos: Python 3.14 e Node.js >=22. Exemplos das primeiras trilhas usam somente a biblioteca padrão; a trilha científica usa as dependências fixadas.
